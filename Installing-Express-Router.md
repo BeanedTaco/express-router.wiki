@@ -1,6 +1,3 @@
-# Installing Express Router
-This page will tell you how to install Express Router.
-
 ## Using the public instance
 The public instance is hosted on https://router-express.glitch.me (though going to the root of this domain redirects you to Glitch). This instance is limited, and if you would like customizable redirects, I would recommend going self-hosted or through Glitch.
 

@@ -1,1 +1,1 @@
-## © Bean / Danny.
+**© Bean / Danny.**
